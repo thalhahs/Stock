@@ -1,0 +1,16 @@
+stock_code,positive_keywords,negative_keywords,fca_detected
+BBRI,2,0,False
+BBCA,1,0,True
+BMRI,1,0,False
+TLKM,0,1,False
+ASII,2,0,False
+UNVR,1,0,False
+ICBP,1,0,False
+INDF,0,2,False
+GOTO,0,3,False
+EXAM,2,0,True
+GGRM,1,0,False
+MEDC,3,0,False
+ADRO,1,0,False
+ANTM,0,1,False
+BRPT,0,1,False

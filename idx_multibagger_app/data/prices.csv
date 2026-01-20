@@ -1,0 +1,16 @@
+stock_code,current_price,price_above_ma20,higher_low,volume_trend,long_downtrend,one_day_spike,gradual_increase,low_liquidity
+BBRI,5000,True,True,True,False,False,True,False
+BBCA,9500,True,True,True,False,False,True,False
+BMRI,4500,True,True,True,False,False,True,False
+TLKM,3650,True,False,True,False,False,False,False
+ASII,6200,True,True,False,False,False,True,False
+UNVR,2850,True,True,True,False,False,True,False
+ICBP,10500,True,True,True,False,False,True,False
+INDF,7150,True,False,True,False,True,False,False
+GOTO,85,False,False,False,True,False,False,True
+EXAM,320,True,True,False,False,False,True,True
+GGRM,4250,True,True,True,False,False,True,False
+MEDC,1320,True,True,True,False,False,True,True
+ADRO,3280,True,True,True,False,False,True,False
+ANTM,1240,True,False,False,False,False,False,False
+BRPT,780,False,False,False,False,True,False,True
